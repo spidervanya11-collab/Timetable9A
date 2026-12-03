@@ -1,0 +1,54 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="14dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="РАСПИСАНИЕ 9А" android:textColor="#D8B4FE" android:textStyle="bold" android:textSize="12sp" />
+        <TextClock android:id="@+id/widgetClock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format24Hour="HH:mm" android:format12Hour="h:mm a" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp" />
+    </LinearLayout>
+    <TextView android:id="@+id/widgetDay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Понедельник" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" />
+    <TextView android:id="@+id/widgetStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:layout_marginBottom="7dp" android:text="Текущий урок" android:textColor="#C4A5E8" android:textSize="11sp" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#54366F" />
+    <LinearLayout android:id="@+id/lessonRows" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:paddingTop="5dp">
+        <LinearLayout android:id="@+id/row1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number1" android:layout_width="22dp" android:layout_height="wrap_content" android:text="1" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time1" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number2" android:layout_width="22dp" android:layout_height="wrap_content" android:text="2" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time2" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number3" android:layout_width="22dp" android:layout_height="wrap_content" android:text="3" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time3" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number4" android:layout_width="22dp" android:layout_height="wrap_content" android:text="4" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time4" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row5" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number5" android:layout_width="22dp" android:layout_height="wrap_content" android:text="5" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time5" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row6" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number6" android:layout_width="22dp" android:layout_height="wrap_content" android:text="6" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time6" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject6" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row7" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number7" android:layout_width="22dp" android:layout_height="wrap_content" android:text="7" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time7" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject7" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/row8" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="6dp" android:paddingEnd="6dp">
+            <TextView android:id="@+id/number8" android:layout_width="22dp" android:layout_height="wrap_content" android:text="8" android:textColor="#B58AD9" android:textStyle="bold" android:textSize="11sp" />
+            <TextView android:id="@+id/time8" android:layout_width="83dp" android:layout_height="wrap_content" android:text="08:00–08:40" android:textColor="#D8C7E8" android:textSize="10sp" />
+            <TextView android:id="@+id/subject8" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Предмет" android:textColor="#FFFFFF" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Нажми, чтобы открыть всё расписание" android:textColor="#9C7DB8" android:textSize="9sp" android:gravity="center" android:paddingTop="3dp" />
+</LinearLayout>
